@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Indigo Intelligence</title>
+<meta name="claude:search" content="The website for Indigo Intelligence, a market research group on Discord covering futures, macro, FDA catalysts and quant. It shows the research desks and daily schedule, compares the free community with the paid Indigo Black tier, and links to join. Pure black private-bank style with thin serif headlines, fine ruled tables and a line chart panel.">
 <meta property="og:title" content="Indigo Intelligence · Established 2026">
 <meta property="og:description" content="Independent market research on futures, equities, macro, FDA catalysts and quant. Join the community free, or Indigo Black (Beta) at $4.99/mo for the first 100 members (regularly $19.99).">
 <meta property="og:image" content="https://indigoinvestments.github.io/og.png">
@@ -10,169 +11,184 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://indigoinvestments.github.io/og.png">
 <meta name="description" content="Independent market research on futures, equities, macro, FDA catalysts and quant. Join the community free, or Indigo Black (Beta) at $4.99/mo for the first 100 members (regularly $19.99).">
-<meta name="theme-color" content="#080808">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
-<meta name="claude:search" content="The website for Indigo Intelligence, a market research group on Discord. It explains what the research covers, compares the free community and the paid Indigo Black tier, and links to join. Black and ivory private-bank style with serif type and fine ruled tables.">
 <link rel="preload" href="fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Cormorant Garamond';font-weight:300;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2')}
-@font-face{font-family:'Cormorant Garamond';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'EB Garamond';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'EB Garamond';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/eb-garamond-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'EB Garamond';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/eb-garamond-latin-400-italic.woff2) format('woff2')}
-:root{color-scheme:dark;--bg:#080808;--fg:#ECE7DD;--mid:#8E897F;--dim:#5A564E;--rule:#2A2824;--acc:#8B8CFF}
+@font-face{font-family:'Cormorant Garamond';font-weight:300;font-display:swap;src:url(fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#000;--panel:#070707;--fg:#ECE7DD;--mid:#8E897F;--dim:#55514B;--rule:#1E1D1B;--rule2:#2E2C28;--acc:#8B8CFF}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:19px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
-a{color:inherit}
 *{font-variant-numeric:lining-nums!important}
-::selection{background:var(--fg);color:var(--bg)}
-/* double hairline frame */
-.frame{position:fixed;inset:14px;border:1px solid var(--rule);pointer-events:none;z-index:20}
-.frame::after{content:"";position:absolute;inset:5px;border:1px solid var(--rule)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 56px}
-.cap{font:500 12px/1.4 "Cormorant Garamond",serif;letter-spacing:.42em;text-transform:uppercase;color:var(--mid)}
-.serif{font-family:"Cormorant Garamond",serif;font-weight:300;letter-spacing:-.005em;line-height:1.04}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px 0 34px;font:500 13px "Cormorant Garamond",serif;letter-spacing:.34em;text-transform:uppercase;text-decoration:none;border:1px solid var(--fg);color:var(--fg);transition:background .25s,color .25s}
-.btn:hover,.btn.p{background:var(--fg);color:var(--bg)}
-.btn.p:hover{background:transparent;color:var(--fg)}
-.btn:focus-visible,a:focus-visible{outline:1px solid var(--fg);outline-offset:4px}
-.mark{font:300 26px/1.1 "Cormorant Garamond",serif;letter-spacing:.06em;white-space:nowrap;text-decoration:none}
-.hair{width:44px;height:1px;background:var(--acc)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+::selection{background:var(--fg);color:#000}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.lab{font:500 11px/1.4 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font:500 14px Inter,sans-serif;letter-spacing:.02em;text-decoration:none;border:1px solid var(--rule2);color:var(--fg);transition:background .2s,border-color .2s}
+.btn:hover{border-color:var(--fg)}
+.btn.p{background:var(--fg);color:#000;border-color:var(--fg)}
+.btn.p:hover{background:#fff}
+.btn:focus-visible,a:focus-visible{outline:1px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(max-width:640px){.btn{letter-spacing:.24em;padding:0 18px 0 22px;font-size:12px}.wrap{padding:0 30px}.frame{inset:8px}.frame::after{inset:4px}body{font-size:18px}}
+@media(max-width:640px){.wrap{padding:0 22px}}
 
-/* header */
-header{padding:46px 0 0;text-align:center}
-header .mark{display:inline-block}
-header .hair{margin:16px auto 0}
-nav{margin-top:26px;display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
-nav a{text-decoration:none;color:var(--mid);transition:color .2s}
-nav a:hover{color:var(--fg)}
-@media(max-width:640px){nav{gap:18px 26px}}
+.top{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:32px;height:68px}
+.mark{font:300 23px/1 'Cormorant Garamond',serif;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.top nav{margin-left:auto;display:flex;gap:30px;font-size:14px}
+.top nav a{text-decoration:none;color:var(--mid)}
+.top nav a:hover{color:var(--fg)}
+.top .btn{min-height:38px;padding:0 16px;font-size:13px}
+@media(max-width:860px){.top nav{display:none}.top .btn{margin-left:auto}}
+@media(max-width:400px){.mark{font-size:20px}.top .btn{padding:0 12px}}
 
-/* hero */
-.hero{text-align:center;padding:120px 0 110px}
-.hero h1{font:300 clamp(58px,10vw,132px)/.98 "Cormorant Garamond",serif;margin:34px 0 0;letter-spacing:-.01em}
-.hero .sub{font:italic 400 clamp(26px,3.4vw,38px)/1.2 "EB Garamond",serif;color:var(--mid);margin:26px 0 0}
-.hero .lead{max-width:30em;margin:40px auto 0;color:var(--mid)}
-.hero .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:46px}
-.hero .vline{width:1px;height:76px;background:var(--acc);margin:64px auto 22px;opacity:.8}
+.hero{padding:84px 0 92px;border-bottom:1px solid var(--rule)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:64px;align-items:center}
+.hero h1{font:300 clamp(50px,5.6vw,80px)/.98 'Cormorant Garamond',serif;letter-spacing:-.012em;margin:22px 0 0}
+.hero h1 span{color:var(--mid)}
+.hero .lead{color:var(--mid);font-size:17px;max-width:33em;margin:28px 0 36px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:52px;border-top:1px solid var(--rule2)}
+.facts div{padding:18px 16px 0 0}
+.facts div+div{padding-left:18px;border-left:1px solid var(--rule)}
+.facts b{display:block;font:300 38px/1.05 'Cormorant Garamond',serif}
+.facts span{font-size:13px;color:var(--mid)}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:56px}}
 
-/* sections */
-section{padding:96px 0;border-top:1px solid var(--rule)}
-.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px 64px;align-items:end;margin-bottom:56px}
-.sh h2{font:300 clamp(44px,6vw,76px)/1.02 "Cormorant Garamond",serif;margin:22px 0 0}
-.sh h2 em{font-family:"EB Garamond",serif;font-weight:400;font-size:.86em}
-.sh p{margin:0;color:var(--mid)}
-@media(max-width:820px){.sh{grid-template-columns:minmax(0,1fr)}}
+.desk{border:1px solid var(--rule2);background:var(--panel)}
+.desk .hd{display:flex;justify-content:space-between;gap:16px;padding:14px 20px;border-bottom:1px solid var(--rule)}
+.desk svg{display:block;width:100%;height:auto}
+.desk table{width:100%;border-collapse:collapse;font-size:14px}
+.desk td{padding:13px 20px;border-top:1px solid var(--rule)}
+.desk td:first-child{color:var(--mid);white-space:nowrap;width:1%}
+.desk td:last-child{text-align:right;color:var(--mid);white-space:nowrap}
+.desk .ft{padding:10px 20px;border-top:1px solid var(--rule);font-size:12px;color:var(--dim)}
+@media(max-width:520px){.desk td{padding:12px 14px}.desk td:last-child{display:none}}
 
-/* ruled tables */
-.rt{border-top:1px solid var(--fg)}
-.rt .r{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:8px 40px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--rule)}
-.rt .k{padding-top:4px}
-.rt .t{font:400 27px/1.2 "Cormorant Garamond",serif}
-.rt .d{color:var(--mid);font-size:17px;margin-top:4px}
-.rt .v{font-style:italic;color:var(--mid);font-size:17px;text-align:right;white-space:nowrap}
-@media(max-width:760px){.rt .r{grid-template-columns:minmax(0,1fr)}.rt .v{text-align:left}}
+section{padding:104px 0;border-bottom:1px solid var(--rule)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:52px}
+.sh h2{font:300 clamp(40px,5vw,64px)/1.02 'Cormorant Garamond',serif;letter-spacing:-.01em;margin:16px 0 0}
+.sh h2 span{color:var(--mid)}
+.sh p{margin:0;color:var(--mid);max-width:34em}
+@media(max-width:860px){.sh{grid-template-columns:minmax(0,1fr)}section{padding:80px 0}}
 
-/* membership */
-.tiers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--rule)}
-.tier{padding:44px 40px 40px;display:flex;flex-direction:column}
-.tier+.tier{border-left:1px solid var(--rule)}
-.tier.i{outline:1px solid var(--fg);outline-offset:-7px}
-.tier h3{font:400 36px/1.1 "Cormorant Garamond",serif;margin:18px 0 0}
-.tier h3 span{font:500 11px "Cormorant Garamond",serif;letter-spacing:.34em;border:1px solid var(--mid);color:var(--mid);padding:4px 8px 3px 11px;vertical-align:middle;margin-left:10px;position:relative;top:-4px}
-.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:26px 0 6px;font-family:"Cormorant Garamond",serif;font-weight:300}
-.price b{font-weight:300;font-size:68px;line-height:1}
-.price span{white-space:nowrap;font-family:"EB Garamond",serif;color:var(--mid);font-size:18px}
-.price s{color:var(--dim);font-size:28px}
-.note{color:var(--mid);font-style:italic;font-size:17px;margin:0 0 30px;min-height:3.2em}
-.tier ul{list-style:none;margin:0 0 36px;padding:0;border-top:1px solid var(--rule);flex:1}
-.tier li{padding:12px 0;border-bottom:1px solid var(--rule);font-size:17px}
-.tier .btn{align-self:stretch}
-@media(max-width:820px){.tiers{grid-template-columns:minmax(0,1fr)}.tier+.tier{border-left:0;border-top:1px solid var(--rule)}.tier{padding:36px 26px}}
-.terms{margin-top:28px;border-top:1px solid var(--fg)}
-.terms .r{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-.terms .r>span:last-child{text-align:right}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule2);border-left:1px solid var(--rule)}
+.grid article{padding:34px 30px 38px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);transition:background .2s}
+.grid article:hover{background:var(--panel)}
+.grid .n{display:flex;justify-content:space-between}
+.grid h3{font:400 30px/1.1 'Cormorant Garamond',serif;margin:44px 0 12px}
+.grid p{margin:0;color:var(--mid);font-size:15px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.grid h3{margin-top:28px}.grid article{padding:28px 22px}}
 
-/* admission */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--fg)}
-.steps div{padding:30px 32px 6px 0}
+.tiers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.tier{border:1px solid var(--rule2);padding:38px 36px;display:flex;flex-direction:column}
+.tier.b{border-color:var(--fg);background:var(--panel)}
+.tier .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.tag{font:500 10px Inter,sans-serif;letter-spacing:.18em;border:1px solid var(--rule2);color:var(--mid);padding:5px 8px}
+.tier.b .tag{border-color:var(--mid);color:var(--fg)}
+.tier h3{font:300 44px/1.05 'Cormorant Garamond',serif;margin:26px 0 0}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:22px 0 4px}
+.price b{font:300 64px/1 'Cormorant Garamond',serif}
+.price span{color:var(--mid);font-size:15px}
+.price s{color:var(--dim);font-size:15px}
+.tier .note{color:var(--mid);font-size:14px;margin:0 0 28px;min-height:3.3em}
+.tier .btn{margin-top:auto}
+@media(max-width:860px){.tiers{grid-template-columns:minmax(0,1fr)}.tier{padding:30px 24px}}
+
+.cmp{width:100%;border-collapse:collapse;margin-top:48px;font-size:15px}
+.cmp th{text-align:left;font-weight:500;padding:14px 0;border-bottom:1px solid var(--fg)}
+.cmp th:not(:first-child),.cmp td:not(:first-child){text-align:center;width:130px}
+.cmp td{padding:14px 0;border-bottom:1px solid var(--rule)}
+.cmp td:first-child{padding-right:16px}
+.cmp .y{display:inline-block;width:6px;height:11px;border:solid var(--fg);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.cmp .no{color:var(--dim)}
+@media(max-width:600px){.cmp{font-size:14px}.cmp th:not(:first-child),.cmp td:not(:first-child){width:84px}}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule2)}
+.steps div{padding:30px 32px 0 0}
 .steps div+div{padding-left:32px;border-left:1px solid var(--rule)}
-.steps i{font:300 54px/1 "Cormorant Garamond",serif;font-style:normal;display:block;margin-bottom:18px}
-.steps b{display:block;font:400 25px/1.2 "Cormorant Garamond",serif;margin-bottom:8px}
-.steps p{margin:0;color:var(--mid);font-size:17px}
-@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}.steps div,.steps div+div{padding:26px 0;border-left:0;border-bottom:1px solid var(--rule)}}
+.steps i{font:300 44px/1 'Cormorant Garamond',serif;font-style:normal;color:var(--mid);display:block;margin-bottom:22px}
+.steps b{display:block;font:400 26px/1.2 'Cormorant Garamond',serif;margin-bottom:8px}
+.steps p{margin:0;color:var(--mid);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps div,.steps div+div{padding:24px 0;border-left:0;border-bottom:1px solid var(--rule)}}
 
-/* closing + footer */
-.close{text-align:center;padding:120px 0}
-.close .mark{font-size:clamp(34px,5vw,52px)}
-.close .hair{margin:22px auto 20px}
-.close .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:54px}
-footer{border-top:1px solid var(--rule);padding:36px 0 60px;font-size:15px;color:var(--dim)}
-footer .wrap{display:flex;justify-content:space-between;gap:18px 40px;flex-wrap:wrap;align-items:baseline}
+.close{text-align:center;padding:120px 0;border-bottom:1px solid var(--rule)}
+.close .mark{font-size:clamp(36px,5.4vw,64px);display:block;white-space:normal}
+.close .hair{width:56px;height:1px;background:var(--acc);margin:26px auto 18px}
+.close .cta{justify-content:center;margin-top:48px}
+footer{padding:34px 0 48px;font-size:13px;color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
 footer a{color:var(--mid);text-decoration:none}
 footer a:hover{color:var(--fg)}
-footer .links{display:flex;gap:28px;flex-wrap:wrap}
-footer .fine{flex-basis:100%;font-style:italic;margin-top:8px}
+footer p{flex-basis:100%;margin:6px 0 0}
 </style></head><body>
-<div class="frame" aria-hidden="true"></div>
 
-<header><div class="wrap">
-<a class="mark" href="#top" id="top">Indigo Intelligence</a>
-<div class="hair"></div>
-<nav class="cap" aria-label="Sections"><a href="#research">I.&nbsp; The Research</a><a href="#membership">II.&nbsp; Membership</a><a href="#admission">III.&nbsp; Admission</a></nav>
+<header class="top"><div class="wrap">
+<a class="mark" href="#">Indigo Intelligence</a>
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#membership">Membership</a><a href="#admission">Admission</a></nav>
+<a class="btn" href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a>
 </div></header>
 
 <main>
 <div class="hero"><div class="wrap">
-<div class="cap">Private Research &nbsp;·&nbsp; Vol. I</div>
-<h1>Independent<br>thinking.</h1>
-<p class="sub">Informed capital.</p>
-<p class="lead">A market research group covering futures, equities, macro, FDA catalysts and quant. Daily research, live alerts, and a room of people who study the market seriously.</p>
-<div class="cta"><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join the community</a><a class="btn" href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a></div>
-<div class="vline"></div>
-<div class="cap">Established 2026</div>
+<div>
+<div class="lab">Established 2026 &nbsp;·&nbsp; Market research</div>
+<h1>Independent thinking.<br><span>Informed capital.</span></h1>
+<p class="lead">Research on futures, equities, macro, FDA catalysts and quant, published every trading day inside a private Discord. Built for people who study the market seriously.</p>
+<div class="cta"><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a><a class="btn" href="https://whop.com/indigo-investments/indigo-vip">Indigo Black · $4.99/mo</a></div>
+<div class="facts">
+<div><b>5</b><span>Research desks</span></div>
+<div><b>$4.99</b><span>Founding rate</span></div>
+<div><b>100</b><span>Founding seats</span></div>
+</div>
+</div>
+<div class="desk" aria-label="Daily research schedule">
+<div class="hd"><span class="lab">The desk</span><span class="lab">ES · NQ</span></div>
+<svg id="ch" viewBox="0 0 600 250" role="img" aria-label="Illustrative price line with volume profile"></svg>
+<table>
+<tr><td>Pre-market</td><td>Morning brief and key levels</td><td>Daily</td></tr>
+<tr><td>7:13 AM</td><td>Earnings on the calendar today</td><td>Stock watch</td></tr>
+<tr><td>Live</td><td>FDA decisions and macro releases</td><td>Alerts</td></tr>
+<tr><td>Post-close</td><td>Close recap: what changed by the bell</td><td>Daily</td></tr>
+<tr><td>5:53 PM</td><td>Intelligence desk: news, Fed, filings</td><td>Weekdays</td></tr>
+</table>
+<div class="ft">Times are Eastern. Chart is illustrative, not market data.</div>
+</div>
 </div></div>
 
 <section id="research"><div class="wrap">
-<div class="sh"><div><div class="cap">I.&nbsp;&nbsp; The Research</div><h2>What we <em>study.</em></h2></div>
-<p>Everything runs inside one Discord server. Some of it is published every morning on a schedule; the rest is members working through the market together.</p></div>
-<div class="rt">
-<div class="r"><span class="cap k">Pre-market</span><div><div class="t">Morning brief</div><div class="d">What moved overnight, the day's data, and the levels traders are watching.</div></div><span class="v">Daily</span></div>
-<div class="r"><span class="cap k">Futures</span><div><div class="t">Order flow</div><div class="d">Footprint, delta, VWAP and liquidity on ES and NQ, one lesson at a time.</div></div><span class="v">Lessons</span></div>
-<div class="r"><span class="cap k">Macro</span><div><div class="t">Data and central banks</div><div class="d">CPI, jobs and Fed days explained as they happen.</div></div><span class="v">Live</span></div>
-<div class="r"><span class="cap k">Biotech</span><div><div class="t">FDA catalysts</div><div class="d">Approvals and rejections posted minutes after they drop, with a 30-day decision calendar.</div></div><span class="v">Live</span></div>
-<div class="r"><span class="cap k">Quant</span><div><div class="t">Quantitative research</div><div class="d">Sharpe, Kelly, regimes and the mathematics behind the strategies.</div></div><span class="v">Deep dives</span></div>
-<div class="r"><span class="cap k">Post-close</span><div><div class="t">Close recap</div><div class="d">What changed by the bell, written up after every session.</div></div><span class="v">Daily</span></div>
-<div class="r"><span class="cap k">Members</span><div><div class="t">The community</div><div class="d">A Q&amp;A forum, paper trading practice, and discussion with other traders.</div></div><span class="v">Always open</span></div>
-</div>
+<div class="sh"><div><div class="lab">I. &nbsp;The research</div><h2>Five desks. <span>One server.</span></h2></div>
+<p>Everything runs inside one Discord. Some of it is published on a schedule every morning and evening; the rest is members working through the market together.</p></div>
+<div class="grid" id="desks"></div>
 </div></section>
 
 <section id="membership"><div class="wrap">
-<div class="sh"><div><div class="cap">II.&nbsp;&nbsp; Membership</div><h2>Two tiers. <em>One desk.</em></h2></div>
-<p>Begin with the community at no cost. Indigo Black opens the private research desk: live alerts, the data rooms and a closed room of members who share research and debate setups.</p></div>
+<div class="sh"><div><div class="lab">II. &nbsp;Membership</div><h2>Two tiers. <span>One desk.</span></h2></div>
+<p>Start with the community at no cost. Indigo Black opens the private research desk: live alerts, the data rooms and a closed room of members who share research and debate setups.</p></div>
 <div class="tiers">
-<div class="tier"><div class="cap">Tier One</div><h3>Community</h3>
-<div class="price"><b>$0</b><span>complimentary</span></div><p class="note">Open to everyone, no card required.</p>
-<ul><li>Morning brief and stock watch</li><li>Order flow lessons and weekend deep dives</li><li>Daily close recaps</li><li>Q&amp;A forum and AI help desk</li><li>Paper trading practice</li><li>Chat and voice rooms</li></ul>
-<a class="btn" href="https://discord.gg/BxA3GytGuB">Join the community</a></div>
-<div class="tier i"><div class="cap">Tier Two</div><h3>Indigo Black<span>BETA</span></h3>
-<div class="price"><b>$4.99</b><span>per month</span><s>$19.99</s></div><p class="note">Founding rate for the first 100 members, held for as long as you stay subscribed. Cancel anytime.</p>
-<ul><li>Everything in Community</li><li>Breaking news, Fed, earnings and filings desk</li><li>Instant FDA alerts and the FDA calendar</li><li>Markets data: ES/NQ levels, rates, FX, futures and options</li><li>Weekday insider buying digest</li><li>Macro and quant research rooms</li><li>Intel analysis room to plan and debate setups</li><li>Live trading voice room and private lounge</li></ul>
+<div class="tier"><div class="row"><span class="lab">Tier one</span><span class="tag">OPEN</span></div>
+<h3>Community</h3>
+<div class="price"><b>Free</b></div>
+<p class="note">Open to everyone. No card required.</p>
+<a class="btn" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a></div>
+<div class="tier b"><div class="row"><span class="lab">Tier two</span><span class="tag">BETA</span></div>
+<h3>Indigo Black</h3>
+<div class="price"><b>$4.99</b><span>per month</span><s>$19.99</s></div>
+<p class="note">Founding rate for the first 100 members, held for as long as you stay subscribed. Cancel anytime.</p>
 <a class="btn p" href="https://whop.com/indigo-investments/indigo-vip">Become a member</a></div>
 </div>
-<div class="terms">
-<div class="r"><span class="cap">Founding rate</span><span>$4.99 / month &nbsp;·&nbsp; first 100 members</span></div>
-<div class="r"><span class="cap">Standard rate</span><span>$19.99 / month</span></div>
-<div class="r"><span class="cap">Billing</span><span>Monthly via Whop &nbsp;·&nbsp; cancel anytime</span></div>
-</div>
+<table class="cmp"><thead><tr><th>What's included</th><th>Community</th><th>Black</th></tr></thead><tbody id="cmp"></tbody></table>
 </div></section>
 
 <section id="admission"><div class="wrap">
-<div class="sh"><div><div class="cap">III.&nbsp;&nbsp; Admission</div><h2>Joining <em>Black.</em></h2></div>
+<div class="sh"><div><div class="lab">III. &nbsp;Admission</div><h2>Joining <span>Indigo Black.</span></h2></div>
 <p>It takes about a minute. Payments are handled by Whop and access is granted in Discord.</p></div>
 <div class="steps">
 <div><i>i.</i><b>Open the link</b><p>Select Become a member and sign in to Whop with Discord.</p></div>
@@ -181,18 +197,35 @@ footer .fine{flex-basis:100%;font-style:italic;margin-top:8px}
 </div>
 </div></section>
 
-<section class="close"><div class="wrap">
-<div class="mark">Indigo Intelligence</div>
+<div class="close"><div class="wrap">
+<span class="mark">Indigo Intelligence</span>
 <div class="hair"></div>
-<div class="cap">Established 2026</div>
-<div class="cta"><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join the community</a><a class="btn" href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a></div>
-</div></section>
+<div class="lab">Established 2026</div>
+<div class="cta"><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a><a class="btn" href="https://whop.com/indigo-investments/indigo-vip">Indigo Black · $4.99/mo</a></div>
+</div></div>
 </main>
 
 <footer><div class="wrap">
-<span class="cap">Est. 2026</span>
-<div class="links cap"><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a><a href="https://www.instagram.com/indigo.nq/">Instagram</a><a href="https://www.tiktok.com/@indigo.nq">TikTok</a></div>
-<span class="cap">@indigo.nq</span>
-<p class="fine">For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
+<span>© 2026 Indigo Intelligence</span>
+<nav aria-label="Links"><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a><a href="https://www.instagram.com/indigo.nq/">Instagram</a><a href="https://www.tiktok.com/@indigo.nq">TikTok</a></nav>
+<p>For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
 </div></footer>
+
+<script>
+{
+const D=[["Futures","Order flow","Footprint, delta, VWAP and liquidity on ES and NQ, one lesson at a time, plus morning levels."],["Macro","Data and central banks","CPI, jobs and Fed days explained as they happen, with the week's economic calendar."],["Biotech","FDA catalysts","Approvals and rejections posted minutes after they drop, with a 30-day decision calendar."],["Equities","Earnings and filings","What reports today, insider buying, and the filings worth reading."],["Quant","Quantitative research","Sharpe, Kelly, regimes and the mathematics behind the strategies."],["Members","The community","A Q&A forum, paper trading practice, and discussion with other traders."]];
+const R=['I','II','III','IV','V','VI'];
+document.getElementById('desks').innerHTML=D.map((d,i)=>`<article><div class="n"><span class="lab">${d[0]}</span><span class="lab">${R[i]}</span></div><h3>${d[1]}</h3><p>${d[2]}</p></article>`).join('');
+const C=[["Morning brief and stock watch",1,1],["Order flow lessons and weekend deep dives",1,1],["Daily close recaps",1,1],["Q&A forum, AI help desk and paper trading",1,1],["Breaking news, Fed, earnings and filings desk",0,1],["Instant FDA alerts and the FDA calendar",0,1],["Markets data: ES/NQ levels, rates, FX, futures and options",0,1],["Weekday insider buying digest",0,1],["Macro and quant research rooms",0,1],["Intel analysis room, live trading voice and private lounge",0,1]];
+const m=v=>v?'<span class="y" role="img" aria-label="Included"></span>':'<span class="no" aria-label="Not included">—</span>';
+document.getElementById('cmp').innerHTML=C.map(c=>`<tr><td>${c[0]}</td><td>${m(c[1])}</td><td>${m(c[2])}</td></tr>`).join('');
+const s=document.getElementById('ch'),r=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+let g='';for(let j=1;j<5;j++)g+=`<line x1="0" x2="600" y1="${j*50}" y2="${j*50}" stroke="#1E1D1B"/>`;
+let v=.38;const p=[];for(let i=0;i<=80;i++){v+=(r(i*3.1+41)-.5)*.09+.004;v=Math.min(.9,Math.max(.1,v));p.push([i/80*450+10,230-v*210])}
+const poc=230-.52*210;
+let pr='';for(let i=0;i<40;i++){const y=20+i*5.2,z=(y-poc)/40,w=(Math.exp(-z*z/2)*.85+.15*r(i+7))*110,on=Math.abs(y-poc)<2.7;pr+=`<line x1="590" x2="${(590-w).toFixed(1)}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${on?'#8B8CFF':'#3A3833'}" stroke-width="${on?2:1.4}"/>`}
+const L=p[p.length-1];
+s.innerHTML=g+pr+`<line x1="0" x2="600" y1="${poc}" y2="${poc}" stroke="#8B8CFF" stroke-width=".8" stroke-dasharray="3 5" opacity=".7"/><polyline points="${p.map(q=>q.map(n=>n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#ECE7DD" stroke-width="1.4"/><circle cx="${L[0]}" cy="${L[1]}" r="3.5" fill="#ECE7DD"/>`;
+}
+</script>
 </body></html>
