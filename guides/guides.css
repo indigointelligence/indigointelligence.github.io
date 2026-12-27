@@ -23,6 +23,10 @@ a:focus-visible{outline:1px solid var(--fg);outline-offset:3px}
 .top nav a{text-decoration:none;color:var(--mid)}
 .top nav a:hover,.top nav a[aria-current]{color:var(--fg)}
 .top .btn{min-height:38px;padding:0 16px;font-size:13px}
+.soc{display:flex;margin:0 -12px}
+.soc a{display:flex;align-items:center;justify-content:center;width:40px;height:44px;color:var(--mid)}
+.soc a:hover{color:var(--fg)}
+.soc svg{width:18px;height:18px}
 
 .head{padding:64px 0 56px;border-bottom:1px solid var(--rule)}
 .crumb{font-size:14px;color:var(--mid)}
@@ -139,4 +143,6 @@ table{font-size:14px}th,td,.ladder td{padding-right:10px}
 .join{padding:28px 22px}.btn{width:100%}.top .btn{width:auto}
 }
 @media(max-width:400px){.mark{font-size:20px}.top .btn{padding:0 12px}}
+@media(max-width:860px){.soc{margin:0 -12px 0 auto}.top .btn{margin-left:0}}
+@media(max-width:480px){.top{top:-41px}.top .wrap{flex-wrap:wrap;height:auto;gap:0}.soc{order:-1;width:100%;margin:0;padding-right:0;height:40px;justify-content:flex-end;transform:translateX(11px)}.soc a{height:40px}.top::before{content:"";position:absolute;left:0;right:0;top:40px;height:1px;background:var(--rule)}.top .btn{margin:15px 0 15px auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
