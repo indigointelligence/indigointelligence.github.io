@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Futures Position Size: How Many MES or MNQ Contracts? | Indigo Intelligence</title>
+<meta name="description" content="Divide the dollars you&#x27;re risking by the stop distance times the point value, then round down. With worked examples and a table for MES and MNQ.">
+<link rel="canonical" href="https://indigointelligence.github.io/guides/futures-position-size.html">
+<meta property="og:title" content="Futures Position Size: How Many MES or MNQ Contracts?">
+<meta property="og:description" content="Divide the dollars you&#x27;re risking by the stop distance times the point value, then round down. With worked examples and a table for MES and MNQ.">
+<meta property="og:image" content="https://indigointelligence.github.io/banner-v2.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://indigointelligence.github.io/guides/futures-position-size.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Indigo Intelligence">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preload" href="../fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Futures Position Size: How Many MES or MNQ Contracts?", "description": "Divide the dollars you're risking by the stop distance times the point value, then round down. With worked examples and a table for MES and MNQ.", "image": "https://indigointelligence.github.io/banner-v2.png", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Indigo Intelligence", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "publisher": {"@type": "Organization", "name": "Indigo Intelligence", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "mainEntityOfPage": "https://indigointelligence.github.io/guides/futures-position-size.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Indigo Intelligence", "item": "https://indigointelligence.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://indigointelligence.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to work out position size in futures", "item": "https://indigointelligence.github.io/guides/futures-position-size.html"}]}]}</script>
+</head><body>
+
+<header class="top"><div class="wrap">
+<a class="mark" href="../">Indigo Intelligence</a>
+<nav aria-label="Sections"><a href="../#research">Research</a><a href="./">Guides</a><a href="../#membership">Membership</a></nav>
+<a class="btn" href="https://discord.gg/BxA3GytGuB">Join free</a>
+</div></header>
+
+<main>
+<div class="head"><div class="wrap">
+<div class="crumb"><a href="./">Guides</a> &nbsp;/&nbsp; Risk</div>
+<h1>How to work out position size in futures</h1>
+<p class="lead">Position size is the dollars you’re willing to lose, divided by what one contract loses if your stop is hit. If you’re risking $100 and your stop is 8 points away in MES, one contract would lose $40. $100 divided by $40 is 2.5, so the answer is two contracts.</p>
+<p class="by">By Indigo Intelligence. Updated December 27, 2026.</p>
+</div></div>
+<div class="wrap page">
+<nav class="toc" aria-label="On this page"><p class="lab">On this page</p><a href="#the-formula">The formula</a><a href="#a-quick-reference-table">A quick reference table</a><a href="#two-worked-examples">Two worked examples</a><a href="#why-the-stop-comes-first">Why the stop comes first</a><a href="#costs-and-slippage">Costs and slippage</a><a href="#how-much-is-dollars-at-risk">How much is "dollars at risk"?</a><a href="#common-questions">Common questions</a></nav>
+<article>
+<h2 id="the-formula">The formula</h2>
+<p><strong>Contracts = dollars at risk ÷ (stop distance in points × value per point)</strong></p>
+<p>Always round down. Rounding 2.5 up to 3 means risking $120 when you decided on $100.</p>
+<p>The value per point is $5 for MES, $2 for MNQ, $50 for ES and $20 for NQ. All of them, plus the new E-nano contracts, are in our <a href="es-nq-tick-value.html">tick value guide</a>.</p>
+<h2 id="a-quick-reference-table">A quick reference table</h2>
+<figure><div class="fig"><table class="data num"><thead><tr><th>Stop</th><th>MES, $100</th><th>MES, $200</th><th>MNQ, $100</th><th>MNQ, $200</th></tr></thead><tbody><tr><td>4 pts</td><td>5</td><td>10</td><td>12</td><td>25</td></tr><tr><td>8 pts</td><td>2</td><td>5</td><td>6</td><td>12</td></tr><tr><td>12 pts</td><td>1</td><td>3</td><td>4</td><td>8</td></tr><tr><td>20 pts</td><td>1</td><td>2</td><td>2</td><td>5</td></tr><tr><td>40 pts</td><td>–</td><td>1</td><td>1</td><td>2</td></tr></tbody></table></div><figcaption>Contracts for each stop distance and dollars at risk, rounded down, before fees.</figcaption></figure>
+<p>A dash means one contract already risks more than your limit. The honest answer there is no trade at that size. A smaller contract is one way around it: E-nanos are a tenth of a micro.</p>
+<h2 id="two-worked-examples">Two worked examples</h2>
+<h3>MES</h3>
+<p>Risk is $200 and the stop is 12 points away. One contract would lose 12 × $5 = $60. $200 ÷ $60 = 3.33, so <strong>3 contracts</strong>, with $180 at risk.</p>
+<h3>MNQ</h3>
+<p>Risk is $150 and the stop is 20 points away. One contract would lose 20 × $2 = $40. $150 ÷ $40 = 3.75, so <strong>3 contracts</strong>, with $120 at risk.</p>
+<h2 id="why-the-stop-comes-first">Why the stop comes first</h2>
+<p>The stop goes where the idea is wrong, such as just past the level you were trading from. Its distance is set by the chart. Size is the part you adjust to fit.</p>
+<p>Doing it the other way round, choosing three contracts and then squeezing the stop to make the dollars work, tends to put the stop inside the market’s normal noise.</p>
+<p>This also takes care of wild days by itself. When ranges get bigger, stops get wider, and the formula hands you a smaller position with the same dollars at risk.</p>
+<h2 id="costs-and-slippage">Costs and slippage</h2>
+<p>The formula assumes you get out exactly at your stop. Add commissions, and allow for a tick or two of slippage. On a 2-point MES stop, each contract risks $10. One tick of slippage each way adds $2.50, which is 25% more than you planned.</p>
+<p>A gap can make the real loss much larger than the formula says. That’s worth remembering for anything held overnight.</p>
+<h2 id="how-much-is-dollars-at-risk">How much is "dollars at risk"?</h2>
+<p>That’s a personal decision, and many trading books use 1% of the account or less as a starting point. What the choice changes is how long you survive a bad run. At 1% a trade, ten losses in a row cost about 9.6% of the account. At 5% they cost about 40%. There’s more on that in our guide to <a href="drawdown-recovery.html">drawdowns</a>.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3>Does margin decide how many contracts I can trade?</h3>
+<p>It decides how many your broker will allow, which is usually far more than your risk limit does. Use the smaller number.</p>
+<h3>Is it the same for stocks?</h3>
+<p>Yes, with one step fewer. Divide the dollars at risk by the distance to the stop. Risking $100 with a $50 entry and a $48 stop gives $100 ÷ $2 = 50 shares.</p>
+<aside class="join"><h2>Keep learning with us</h2><p>The risk chapter in our Discord covers position size, stops, R-multiples and drawdowns in order. Work out a few examples there and ask someone to check your math.</p><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a></aside>
+
+</article>
+</div>
+<section class="more"><div class="wrap"><h2>Read next</h2><div class="cards"><a href="es-nq-tick-value.html"><b>ES, NQ, MES and MNQ: tick and point values</b><span>What one tick and one point are worth, from full size to E-nano.</span></a><a href="risk-reward-win-rate.html"><b>Risk-reward and break-even win rate</b><span>How often you need to be right, for any risk-reward ratio.</span></a><a href="stop-market-vs-stop-limit.html"><b>Stop-market vs stop-limit orders</b><span>One guarantees the exit, the other guarantees the price.</span></a></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 Indigo Intelligence</span>
+<nav aria-label="Links"><a href="./">Guides</a><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a><a href="https://www.instagram.com/indigointelligence.hq/">Instagram</a><a href="https://www.tiktok.com/@indigo.intelligence">TikTok</a></nav>
+<p>For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
+</div></footer>
+</body></html>

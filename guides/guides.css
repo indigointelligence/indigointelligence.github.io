@@ -75,6 +75,16 @@ td b{font-weight:500}
 .bar b{font-weight:400;text-align:right}
 .bar u{display:block;height:12px;background:#4A4741}
 .bar.r u{background:var(--fg)}
+.bar.w{grid-template-columns:44px 1fr}
+.pair td:nth-child(n+2){width:42%}
+.pair td:last-child,.pair th:last-child,.one td:last-child,.one th:last-child{text-align:left;color:var(--read)}
+.pair th:last-child,.one th:last-child{color:var(--fg)}
+.one td:last-child{width:72%}.one.long td:last-child{width:62%}.one.long td{white-space:normal}
+.one .bar{grid-template-columns:54px 1fr;gap:14px}
+.num td:nth-child(n+2),.num th:nth-child(n+2){text-align:right;padding-right:0;padding-left:10px}
+.num td{font-variant-numeric:lining-nums tabular-nums!important;white-space:nowrap}
+article ol{margin:0 0 24px;padding-left:22px}
+article ol:not(.path) li{padding:0 0 10px 6px}
 .sum{display:flex;flex-wrap:wrap;gap:6px 28px;padding-top:16px;border-top:1px solid var(--rule2);margin-top:6px;font-size:15px}
 .dom th:nth-child(-n+3),.dom td:nth-child(-n+3){text-align:center;width:30%}
 .dom td:nth-child(2){color:var(--fg)}
