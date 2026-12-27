@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stacked Imbalances on a Footprint Chart, Explained | Indigo Intelligence</title>
+<meta name="description" content="How a footprint chart decides what counts as an imbalance, why it compares prices diagonally, and what three in a row tells you.">
+<link rel="canonical" href="https://indigointelligence.github.io/guides/stacked-imbalances.html">
+<meta property="og:title" content="Stacked Imbalances on a Footprint Chart, Explained">
+<meta property="og:description" content="How a footprint chart decides what counts as an imbalance, why it compares prices diagonally, and what three in a row tells you.">
+<meta property="og:image" content="https://indigointelligence.github.io/banner-v2.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://indigointelligence.github.io/guides/stacked-imbalances.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Indigo Intelligence">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preload" href="../fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Stacked Imbalances on a Footprint Chart, Explained", "description": "How a footprint chart decides what counts as an imbalance, why it compares prices diagonally, and what three in a row tells you.", "image": "https://indigointelligence.github.io/banner-v2.png", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Indigo Intelligence", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "publisher": {"@type": "Organization", "name": "Indigo Intelligence", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "mainEntityOfPage": "https://indigointelligence.github.io/guides/stacked-imbalances.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Indigo Intelligence", "item": "https://indigointelligence.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://indigointelligence.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Stacked imbalances explained", "item": "https://indigointelligence.github.io/guides/stacked-imbalances.html"}]}]}</script>
+</head><body>
+
+<header class="top"><div class="wrap">
+<a class="mark" href="../">Indigo Intelligence</a>
+<nav aria-label="Sections"><a href="../#research">Research</a><a href="./">Guides</a><a href="../#membership">Membership</a></nav>
+<div class="soc"><a href="https://www.tiktok.com/@indigo.intelligence" aria-label="TikTok"><svg viewBox="-1 -1 26 26" aria-hidden="true" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/indigointelligence.hq/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+<a class="btn" href="https://discord.gg/BxA3GytGuB">Join free</a>
+</div></header>
+
+<main>
+<div class="head"><div class="wrap">
+<div class="crumb"><a href="./">Guides</a> &nbsp;/&nbsp; Order flow</div>
+<h1>Stacked imbalances explained</h1>
+<p class="lead">An imbalance is a price on a footprint chart where one side traded several times more than the other. A stacked imbalance is three or more of them in a row on the same side. It shows that buyers or sellers kept pushing through several prices, and didn’t just win one.</p>
+<p class="by">By Indigo Intelligence. Updated December 27, 2026.</p>
+</div></div>
+<div class="wrap page">
+<nav class="toc" aria-label="On this page"><p class="lab">On this page</p><a href="#why-the-comparison-is-diagonal">Why the comparison is diagonal</a><a href="#the-setting-changes-what-you-see">The setting changes what you see</a><a href="#what-a-stack-tells-you">What a stack tells you</a><a href="#where-it-appears-matters">Where it appears matters</a><a href="#common-questions">Common questions</a></nav>
+<article>
+<figure><div class="fig"><table class="ladder fp"><thead><tr><th>Price</th><th>Sold at bid</th><th>Bought at ask</th><th>Ratio</th></tr></thead><tbody><tr><td>6,021.00</td><td><span class="bar l"><b>45</b><i><u style="width:8.7%"></u></i></span></td><td><span class="bar r"><b>88</b><i><u style="width:17.1%"></u></i></span></td><td>0.7</td></tr><tr><td>6,020.75</td><td><span class="bar l"><b>120</b><i><u style="width:23.3%"></u></i></span></td><td><span class="bar r"><b>160</b><i><u style="width:31.1%"></u></i></span></td><td>2.6</td></tr><tr class=on><td>6,020.50</td><td><span class="bar l"><b>62</b><i><u style="width:12.0%"></u></i></span></td><td><span class="bar r"><b>390</b><i><u style="width:75.7%"></u></i></span></td><td>4.1</td></tr><tr class=on><td>6,020.25</td><td><span class="bar l"><b>95</b><i><u style="width:18.4%"></u></i></span></td><td><span class="bar r"><b>452</b><i><u style="width:87.8%"></u></i></span></td><td>4.1</td></tr><tr class=on><td>6,020.00</td><td><span class="bar l"><b>110</b><i><u style="width:21.4%"></u></i></span></td><td><span class="bar r"><b>515</b><i><u style="width:100.0%"></u></i></span></td><td>3.7</td></tr><tr><td>6,019.75</td><td><span class="bar l"><b>140</b><i><u style="width:27.2%"></u></i></span></td><td><span class="bar r"><b>210</b><i><u style="width:40.8%"></u></i></span></td><td>1.2</td></tr><tr><td>6,019.50</td><td><span class="bar l"><b>175</b><i><u style="width:34.0%"></u></i></span></td><td><span class="bar r"><b>96</b><i><u style="width:18.6%"></u></i></span></td><td></td></tr></tbody></table></div><figcaption>Ratio = bought at this price ÷ sold one tick below. Three in a row at 3 or more make a stack. Illustrative numbers.</figcaption></figure>
+<h2 id="why-the-comparison-is-diagonal">Why the comparison is diagonal</h2>
+<p>At any moment there’s a bid and, one tick higher, an ask. Someone in a hurry to sell trades at the bid. Someone in a hurry to buy trades at the ask. So the two sides competing at the same moment sit one tick apart, and footprint charts compare them that way:</p>
+<ul><li><strong>Buy imbalance:</strong> contracts bought at this price against contracts sold <strong>one tick below</strong>.</li><li><strong>Sell imbalance:</strong> contracts sold at this price against contracts bought <strong>one tick above</strong>.</li></ul>
+<p>In the chart, 390 contracts were bought at 6,020.50 and 95 were sold at 6,020.25. That’s 390 ÷ 95 = <strong>4.1</strong>, so buyers there were about four times as active.</p>
+<h2 id="the-setting-changes-what-you-see">The setting changes what you see</h2>
+<p>Most platforms let you pick the ratio, and 3 to 1 or 4 to 1 are common choices. Some show it as 300% or 400%.</p>
+<p>With a ratio of 3, the example has three imbalances in a row, which is a stack. At 4, the one at 6,020.00 drops out because it’s only 3.7, and the stack is gone. Nothing about the trading changed. Two people with different settings can look at the same candle and see different things, so choose one setting and stay with it.</p>
+<p>It also helps to set a minimum size. In a quiet market, 6 contracts against 1 is a ratio of 6 and means very little.</p>
+<h2 id="what-a-stack-tells-you">What a stack tells you</h2>
+<p>One imbalance is common. Several in a row means the same side was in a hurry at every price on the way.</p>
+<p>Traders often mark that area, because the people who bought there now have a position to defend:</p>
+<ul><li><strong>If price comes back and holds,</strong> buyers were willing to step in again at the same prices.</li><li><strong>If price goes straight through,</strong> those buyers are holding a loss, and their exits can add to the move.</li></ul>
+<p>Neither result is known ahead of time. The stack marks a place to watch.</p>
+<h2 id="where-it-appears-matters">Where it appears matters</h2>
+<ul><li><strong>At the start of a move out of a range,</strong> it shows that the breakout had real urgency behind it.</li><li><strong>At the very top of a long rally,</strong> it can be late buyers. If price can’t go any higher on that much buying, that’s closer to <a href="absorption-vs-exhaustion.html">absorption</a>.</li><li><strong>In the middle of a choppy range,</strong> it usually doesn’t mean much.</li></ul>
+<h2 id="common-questions">Common questions</h2>
+<h3>Is a stacked imbalance the same as delta?</h3>
+<p>No. <a href="cumulative-delta.html">Delta</a> adds up the whole candle into one number. Imbalances show where inside the candle the difference happened.</p>
+<h3>How many make a stack?</h3>
+<p>Three in a row is the usual minimum. Many platforms let you change it.</p>
+<h3>Do imbalances work on any market?</h3>
+<p>They need a market with central volume data, such as futures. A spot forex chart only shows your broker’s own volume.</p>
+<aside class="join"><h2>Keep learning with us</h2><p>Imbalances have their own lesson in our Discord, in a full chapter on order flow with a quiz after each lesson.</p><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a></aside>
+
+</article>
+</div>
+<section class="more"><div class="wrap"><h2>Read next</h2><div class="cards"><a href="footprint-charts.html"><b>How to read a footprint chart</b><span>What the two numbers at each price mean, and how to read a whole candle.</span></a><a href="absorption-vs-exhaustion.html"><b>Absorption vs exhaustion</b><span>Two ways a move can stop, and how to tell which one you’re seeing.</span></a><a href="cumulative-delta.html"><b>Cumulative delta (CVD), explained</b><span>Who is being aggressive, how it adds up, and what a divergence shows.</span></a></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 Indigo Intelligence</span>
+<nav aria-label="Links"><a href="./">Guides</a><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a><a href="https://www.instagram.com/indigointelligence.hq/">Instagram</a><a href="https://www.tiktok.com/@indigo.intelligence">TikTok</a></nav>
+<p>For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
+</div></footer>
+</body></html>
