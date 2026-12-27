@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Read a Footprint Chart, With an ES Example | Indigo Intelligence</title>
+<meta name="description" content="A footprint chart shows the volume traded at the bid and the ask at every price inside a candle. How to read one, row by row, with a worked ES example.">
+<link rel="canonical" href="https://indigointelligence.github.io/guides/footprint-charts.html">
+<meta property="og:title" content="How to Read a Footprint Chart, With an ES Example">
+<meta property="og:description" content="A footprint chart shows the volume traded at the bid and the ask at every price inside a candle. How to read one, row by row, with a worked ES example.">
+<meta property="og:image" content="https://indigointelligence.github.io/banner-v2.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://indigointelligence.github.io/guides/footprint-charts.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Indigo Intelligence">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preload" href="../fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Read a Footprint Chart, With an ES Example", "description": "A footprint chart shows the volume traded at the bid and the ask at every price inside a candle. How to read one, row by row, with a worked ES example.", "image": "https://indigointelligence.github.io/banner-v2.png", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Indigo Intelligence", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "publisher": {"@type": "Organization", "name": "Indigo Intelligence", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "mainEntityOfPage": "https://indigointelligence.github.io/guides/footprint-charts.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Indigo Intelligence", "item": "https://indigointelligence.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://indigointelligence.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to read a footprint chart", "item": "https://indigointelligence.github.io/guides/footprint-charts.html"}]}]}</script>
+</head><body>
+
+<header class="top"><div class="wrap">
+<a class="mark" href="../">Indigo Intelligence</a>
+<nav aria-label="Sections"><a href="../#research">Research</a><a href="./">Guides</a><a href="../#membership">Membership</a></nav>
+<a class="btn" href="https://discord.gg/BxA3GytGuB">Join free</a>
+</div></header>
+
+<main>
+<div class="head"><div class="wrap">
+<div class="crumb"><a href="./">Guides</a> &nbsp;/&nbsp; Order flow</div>
+<h1>How to read a footprint chart</h1>
+<p class="lead">A footprint chart opens up a candle and shows how much traded at each price inside it. Every row has two numbers: contracts sold at the bid on the left, contracts bought at the ask on the right.</p>
+<p class="by">By Indigo Intelligence. Updated December 27, 2026.</p>
+</div></div>
+<div class="wrap page">
+<nav class="toc" aria-label="On this page"><p class="lab">On this page</p><a href="#how-to-read-one-row">How to read one row</a><a href="#reading-the-whole-candle">Reading the whole candle</a><a href="#three-things-traders-look-for">Three things traders look for</a><a href="#where-footprints-mislead">Where footprints mislead</a><a href="#common-questions">Common questions</a></nav>
+<article>
+<figure><div class="fig"><table class="ladder fp"><thead><tr><th>Price</th><th>Sold at bid</th><th>Bought at ask</th><th></th></tr></thead><tbody><tr><td>6,001.75</td><td><span class="bar l"><b>38</b><i><u style="width:7.0%"></u></i></span></td><td><span class="bar r"><b>64</b><i><u style="width:11.9%"></u></i></span></td><td>High</td></tr><tr><td>6,001.50</td><td><span class="bar l"><b>72</b><i><u style="width:13.3%"></u></i></span></td><td><span class="bar r"><b>155</b><i><u style="width:28.7%"></u></i></span></td><td>Close</td></tr><tr><td>6,001.25</td><td><span class="bar l"><b>96</b><i><u style="width:17.8%"></u></i></span></td><td><span class="bar r"><b>210</b><i><u style="width:38.9%"></u></i></span></td><td></td></tr><tr><td>6,001.00</td><td><span class="bar l"><b>140</b><i><u style="width:25.9%"></u></i></span></td><td><span class="bar r"><b>188</b><i><u style="width:34.8%"></u></i></span></td><td>Open</td></tr><tr><td>6,000.75</td><td><span class="bar l"><b>205</b><i><u style="width:38.0%"></u></i></span></td><td><span class="bar r"><b>176</b><i><u style="width:32.6%"></u></i></span></td><td></td></tr><tr><td>6,000.50</td><td><span class="bar l"><b>318</b><i><u style="width:58.9%"></u></i></span></td><td><span class="bar r"><b>162</b><i><u style="width:30.0%"></u></i></span></td><td></td></tr><tr class=on><td>6,000.25</td><td><span class="bar l"><b>540</b><i><u style="width:100.0%"></u></i></span></td><td><span class="bar r"><b>134</b><i><u style="width:24.8%"></u></i></span></td><td>Most volume</td></tr><tr><td>6,000.00</td><td><span class="bar l"><b>212</b><i><u style="width:39.3%"></u></i></span></td><td><span class="bar r"><b>0</b><i><u style="width:0.0%"></u></i></span></td><td>Low</td></tr></tbody></table><div class="sum"><span>Sold 1,621</span><span>Bought 1,089</span><span>Delta −532</span></div></div><figcaption>One five-minute ES candle, opened up. Illustrative numbers.</figcaption></figure>
+<h2 id="how-to-read-one-row">How to read one row</h2>
+<p>Take the row at 6,000.50, which reads <strong>318 × 162</strong>. That means 318 contracts were sold by traders hitting the bid, and 162 were bought by traders lifting the ask. Sellers were the more aggressive side at that price.</p>
+<p>Layouts vary by platform. Some show a single net number at each price, and some show total volume only, so check the settings before you read anything into the numbers.</p>
+<ul><li><strong>Bid × ask:</strong> both sides at every price, as in the example here.</li><li><strong>Delta footprint:</strong> buyers minus sellers at each price, as one number.</li><li><strong>Volume footprint:</strong> total contracts at each price, with no split.</li></ul>
+<h2 id="reading-the-whole-candle">Reading the whole candle</h2>
+<p>Add up the example. Sellers traded 1,621 contracts at the bid and buyers traded 1,089 at the ask, so the candle’s delta is <strong>−532</strong>. On that number alone you’d expect a weak candle.</p>
+<p>It closed at 6,001.50, one tick below its high. Sellers were the aggressive side and still couldn’t hold price down, which means somebody was buying what they sold. Order flow traders call that <a href="cumulative-delta.html#absorption">absorption</a>. An ordinary candlestick would show the long lower wick without showing the 2,710 contracts behind it.</p>
+<h2 id="three-things-traders-look-for">Three things traders look for</h2>
+<h3>The busiest price in the bar</h3>
+<p>In the example it’s 6,000.25, where 674 contracts traded. It’s the bar’s own point of control, the same idea as the <a href="volume-profile.html">POC on a volume profile</a>.</p>
+<h3>Imbalances</h3>
+<p>An imbalance is one side heavily outweighing the other. Most platforms compare diagonally: sellers at one price against buyers one tick higher, because those two groups were trading against the same spread. Here 540 sold at 6,000.25 compares with 162 bought at 6,000.50, a ratio of 3.3 to 1. Many traders use 3 to 1 as the cutoff.</p>
+<h3>Finished and unfinished lows</h3>
+<p>At the very bottom, 212 contracts sold and none were bought at the ask. A zero on one side of an extreme is often read as a finished auction. When both sides traded at the extreme, some traders expect price to come back to it later.</p>
+<h2 id="where-footprints-mislead">Where footprints mislead</h2>
+<p>A large number in the middle of nowhere doesn’t say much. The same number at yesterday’s low, or at the edge of a value area, is worth a look. Pick your levels first and use the footprint to see how price behaves when it reaches them.</p>
+<p>Bar size matters as well. On very short bars each row holds too few contracts to mean anything. Five-minute and fifteen-minute bars are common starting points for ES.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3>Do footprint charts work on stocks?</h3>
+<p>Partly. ES and NQ trade on one central exchange, so the volume is complete. Stock trades are spread over many venues, and what you see depends on your data feed.</p>
+<h3>Do I need footprints as a beginner?</h3>
+<p>No. Learn support and resistance and the <a href="depth-of-market.html">order book</a> first. Footprints add detail to levels you already understand.</p>
+<aside class="join"><h2>Keep learning with us</h2><p>Footprints make more sense when you watch them with other people. The order flow chapter in our Discord goes through absorption, exhaustion and stacked imbalances one lesson at a time.</p><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a></aside>
+
+</article>
+</div>
+<section class="more"><div class="wrap"><h2>Read next</h2><div class="cards"><a href="cumulative-delta.html"><b>Cumulative delta (CVD), explained</b><span>Who is being aggressive, how it adds up, and what a divergence shows.</span></a><a href="volume-profile.html"><b>Volume profile: POC, VAH, VAL and value area</b><span>The point of control, the value area, and what the shapes mean.</span></a><a href="depth-of-market.html"><b>How to read the DOM (depth of market)</b><span>The live ladder of waiting orders, and why some of them vanish.</span></a></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 Indigo Intelligence</span>
+<nav aria-label="Links"><a href="./">Guides</a><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://whop.com/indigo-investments/indigo-vip">Indigo Black</a><a href="https://www.instagram.com/indigointelligence.hq/">Instagram</a><a href="https://www.tiktok.com/@indigo.intelligence">TikTok</a></nav>
+<p>For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
+</div></footer>
+</body></html>
