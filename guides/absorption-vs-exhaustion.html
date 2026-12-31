@@ -1,70 +1,18 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Absorption vs Exhaustion in Order Flow | Indigo Terminal</title>
 <meta name="description" content="Both can stop a move, for opposite reasons. Absorption is heavy volume that goes nowhere. Exhaustion is a move that runs out of buyers or sellers.">
-<link rel="canonical" href="https://indigointelligence.github.io/guides/absorption-vs-exhaustion.html">
-<meta property="og:title" content="Absorption vs Exhaustion in Order Flow">
+<link rel="canonical" href="https://indigoterminal.com/guides/absorption-vs-exhaustion.html">
+<meta http-equiv="refresh" content="0; url=https://indigoterminal.com/guides/absorption-vs-exhaustion.html">
+<meta property="og:title" content="Absorption vs Exhaustion in Order Flow | Indigo Terminal">
 <meta property="og:description" content="Both can stop a move, for opposite reasons. Absorption is heavy volume that goes nowhere. Exhaustion is a move that runs out of buyers or sellers.">
-<meta property="og:image" content="https://indigointelligence.github.io/banner-v3.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:url" content="https://indigointelligence.github.io/guides/absorption-vs-exhaustion.html">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Indigo Terminal">
+<meta property="og:url" content="https://indigoterminal.com/guides/absorption-vs-exhaustion.html">
+<meta property="og:image" content="https://indigoterminal.com/link.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
-<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../favicon.png">
-<link rel="preload" href="../fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="guides.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Absorption vs Exhaustion in Order Flow", "description": "Both can stop a move, for opposite reasons. Absorption is heavy volume that goes nowhere. Exhaustion is a move that runs out of buyers or sellers.", "image": "https://indigointelligence.github.io/banner-v3.png", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Indigo Terminal", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "publisher": {"@type": "Organization", "name": "Indigo Terminal", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "mainEntityOfPage": "https://indigointelligence.github.io/guides/absorption-vs-exhaustion.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Indigo Terminal", "item": "https://indigointelligence.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://indigointelligence.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Absorption vs exhaustion", "item": "https://indigointelligence.github.io/guides/absorption-vs-exhaustion.html"}]}]}</script>
-</head><body>
-
-<header class="top"><div class="wrap">
-<a class="mark" href="../">Indigo Terminal</a>
-<nav aria-label="Sections"><a href="../#research">Research</a><a href="./">Guides</a><a href="../#website">Website</a></nav>
-<div class="soc"><a href="https://www.tiktok.com/@indigo.intelligence" aria-label="TikTok"><svg viewBox="-1 -1 26 26" aria-hidden="true" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/indigoterminal/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
-<a class="btn" href="https://discord.gg/BxA3GytGuB">Join free</a>
-</div></header>
-
-<main>
-<div class="head"><div class="wrap">
-<div class="crumb"><a href="./">Guides</a> &nbsp;/&nbsp; Order flow</div>
-<h1>Absorption vs exhaustion</h1>
-<p class="lead">Absorption and exhaustion can look identical on a candlestick chart: price pushes up, stops and turns. The volume underneath is the opposite. In absorption, a lot trades and price can’t get through. In exhaustion, almost nothing trades, because nobody is left to push.</p>
-<p class="by">By Indigo Terminal. Updated December 27, 2026.</p>
-</div></div>
-<div class="wrap page">
-<nav class="toc" aria-label="On this page"><p class="lab">On this page</p><a href="#same-high-different-story">Same high, different story</a><a href="#how-to-spot-absorption">How to spot absorption</a><a href="#how-to-spot-exhaustion">How to spot exhaustion</a><a href="#neither-one-is-a-signal-by-itself">Neither one is a signal by itself</a><a href="#common-questions">Common questions</a></nav>
-<article>
-<figure><div class="fig"><table class="ladder pair"><thead><tr><th>Price</th><th>Absorption</th><th>Exhaustion</th></tr></thead><tbody><tr><td>6,020.00</td><td><span class="bar r w"><b>1,480</b><i><u style="width:100.0%"></u></i></span></td><td><span class="bar r w"><b>6</b><i><u style="width:0.4%"></u></i></span></td></tr><tr><td>6,019.75</td><td><span class="bar r w"><b>910</b><i><u style="width:61.5%"></u></i></span></td><td><span class="bar r w"><b>14</b><i><u style="width:0.9%"></u></i></span></td></tr><tr><td>6,019.50</td><td><span class="bar r w"><b>420</b><i><u style="width:28.4%"></u></i></span></td><td><span class="bar r w"><b>48</b><i><u style="width:3.2%"></u></i></span></td></tr><tr><td>6,019.25</td><td><span class="bar r w"><b>310</b><i><u style="width:20.9%"></u></i></span></td><td><span class="bar r w"><b>130</b><i><u style="width:8.8%"></u></i></span></td></tr><tr><td>6,019.00</td><td><span class="bar r w"><b>260</b><i><u style="width:17.6%"></u></i></span></td><td><span class="bar r w"><b>260</b><i><u style="width:17.6%"></u></i></span></td></tr><tr><td>6,018.75</td><td><span class="bar r w"><b>240</b><i><u style="width:16.2%"></u></i></span></td><td><span class="bar r w"><b>310</b><i><u style="width:20.9%"></u></i></span></td></tr><tr><td>6,018.50</td><td><span class="bar r w"><b>205</b><i><u style="width:13.9%"></u></i></span></td><td><span class="bar r w"><b>345</b><i><u style="width:23.3%"></u></i></span></td></tr></tbody></table></div><figcaption>Contracts bought at the ask near two different highs in ES, on the same scale. Illustrative numbers.</figcaption></figure>
-<h2 id="same-high-different-story">Same high, different story</h2>
-<p>Both columns show contracts bought at the ask near a high of 6,020.00.</p>
-<p>On the left, buying gets heavier as price rises. At the top tick, 1,480 contracts are bought and price still doesn’t trade at 6,020.25. Someone is selling to every one of those buyers. That’s <strong>absorption</strong>.</p>
-<p>On the right, buying fades with every tick, down to 6 contracts at the high. Nobody had to block the move. It ran out of buyers. That’s <strong>exhaustion</strong>.</p>
-<table><thead><tr><th></th><th>Absorption</th><th>Exhaustion</th></tr></thead><tbody><tr><td>Volume at the extreme</td><td>Heavy</td><td>Very light</td></tr><tr><td>Delta</td><td>Strong, with no progress</td><td>Fading on each push</td></tr><tr><td>What stopped price</td><td>Large resting orders</td><td>No one left to push</td></tr><tr><td>The tape</td><td>Busy</td><td>Slows down</td></tr><tr><td>When it fails</td><td>The resting orders run out and price breaks through</td><td>It was only a pause and the move resumes</td></tr></tbody></table>
-<h2 id="how-to-spot-absorption">How to spot absorption</h2>
-<p>Look for effort without a result. Volume and <a href="cumulative-delta.html">delta</a> are large, price barely moves, and it goes on for seconds or minutes at the same level. A <a href="footprint-charts.html">footprint chart</a> makes it easier to see, because you can read how much traded at that exact price.</p>
-<p>It’s most meaningful at a price people were already watching: yesterday’s high or low, the overnight high or low, the edge of a value area or a round number.</p>
-<h2 id="how-to-spot-exhaustion">How to spot exhaustion</h2>
-<p>Look for a move losing its fuel. Say ES falls into the overnight low in three pushes, and the volume sold at the bid on each push goes from 1,200 to 600 to 150 contracts. Price made new lows each time with fewer and fewer sellers behind it.</p>
-<p>Other signs are smaller candles, longer wicks and a tape that goes quiet at the extreme.</p>
-<h2 id="neither-one-is-a-signal-by-itself">Neither one is a signal by itself</h2>
-<p>A wall can give way. When the resting orders behind an absorption are used up, everyone leaning on them has to get out, and price can move fast. Exhaustion in the middle of a trend is often just a breather before the next push.</p>
-<p>That’s why traders wait for price to confirm it, usually by moving away from the level and breaking the last small swing in the other direction. Until then, all you know is that the move has stopped.</p>
-<h2 id="common-questions">Common questions</h2>
-<h3>Can both happen at the same high?</h3>
-<p>Yes. Buyers can be absorbed on the first test and be missing on the second. The second push on much lighter volume is a pattern many traders look for.</p>
-<h3>Do I need special software?</h3>
-<p>You need something that splits volume by bid and ask, such as a footprint chart, or at least a delta indicator. A normal volume bar shows total volume for the candle and not where in the candle it traded.</p>
-<aside class="join"><h2>Keep learning with us</h2><p>Absorption and exhaustion each have a lesson in our Discord, with worked examples and a quiz. Post a chart and ask which one people think it is.</p><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a></aside>
-
-</article>
-</div>
-<section class="more"><div class="wrap"><h2>Read next</h2><div class="cards"><a href="footprint-charts.html"><b>How to read a footprint chart</b><span>What the two numbers at each price mean, and how to read a whole candle.</span></a><a href="cumulative-delta.html"><b>Cumulative delta (CVD), explained</b><span>Who is being aggressive, how it adds up, and what a divergence shows.</span></a><a href="depth-of-market.html"><b>How to read the DOM (depth of market)</b><span>The live ladder of waiting orders, and why some of them vanish.</span></a></div></div></section>
-</main>
-
-<footer><div class="wrap">
-<span>© 2026 Indigo Terminal</span>
-<nav aria-label="Links"><a href="./">Guides</a><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://www.instagram.com/indigoterminal/">Instagram</a><a href="https://www.tiktok.com/@indigo.intelligence">TikTok</a></nav>
-<p>For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
-</div></footer>
-</body></html>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#000;color:#f4efe4;font:18px Georgia,serif}a{color:inherit}</style>
+</head>
+<body><p>This page has moved to <a href="https://indigoterminal.com/guides/absorption-vs-exhaustion.html">indigoterminal.com</a>.</p></body>
+</html>
