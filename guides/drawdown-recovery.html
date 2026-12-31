@@ -1,69 +1,18 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Drawdown Recovery Table: Gain Needed to Break Even | Indigo Terminal</title>
 <meta name="description" content="Lose 20% and you need 25% to get back. Lose 50% and you need 100%. The full table, the formula and what losing streaks do to an account.">
-<link rel="canonical" href="https://indigointelligence.github.io/guides/drawdown-recovery.html">
-<meta property="og:title" content="Drawdown Recovery Table: Gain Needed to Break Even">
+<link rel="canonical" href="https://indigoterminal.com/guides/drawdown-recovery.html">
+<meta http-equiv="refresh" content="0; url=https://indigoterminal.com/guides/drawdown-recovery.html">
+<meta property="og:title" content="Drawdown Recovery Table: Gain Needed to Break Even | Indigo Terminal">
 <meta property="og:description" content="Lose 20% and you need 25% to get back. Lose 50% and you need 100%. The full table, the formula and what losing streaks do to an account.">
-<meta property="og:image" content="https://indigointelligence.github.io/banner-v3.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:url" content="https://indigointelligence.github.io/guides/drawdown-recovery.html">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Indigo Terminal">
+<meta property="og:url" content="https://indigoterminal.com/guides/drawdown-recovery.html">
+<meta property="og:image" content="https://indigoterminal.com/link.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
-<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../favicon.png">
-<link rel="preload" href="../fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="guides.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Drawdown Recovery Table: Gain Needed to Break Even", "description": "Lose 20% and you need 25% to get back. Lose 50% and you need 100%. The full table, the formula and what losing streaks do to an account.", "image": "https://indigointelligence.github.io/banner-v3.png", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Indigo Terminal", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "publisher": {"@type": "Organization", "name": "Indigo Terminal", "url": "https://indigointelligence.github.io/", "logo": "https://indigointelligence.github.io/favicon.png"}, "mainEntityOfPage": "https://indigointelligence.github.io/guides/drawdown-recovery.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Indigo Terminal", "item": "https://indigointelligence.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://indigointelligence.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Drawdown recovery: the gain you need to get back", "item": "https://indigointelligence.github.io/guides/drawdown-recovery.html"}]}]}</script>
-</head><body>
-
-<header class="top"><div class="wrap">
-<a class="mark" href="../">Indigo Terminal</a>
-<nav aria-label="Sections"><a href="../#research">Research</a><a href="./">Guides</a><a href="../#website">Website</a></nav>
-<div class="soc"><a href="https://www.tiktok.com/@indigo.intelligence" aria-label="TikTok"><svg viewBox="-1 -1 26 26" aria-hidden="true" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/indigoterminal/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
-<a class="btn" href="https://discord.gg/BxA3GytGuB">Join free</a>
-</div></header>
-
-<main>
-<div class="head"><div class="wrap">
-<div class="crumb"><a href="./">Guides</a> &nbsp;/&nbsp; Risk</div>
-<h1>Drawdown recovery: the gain you need to get back</h1>
-<p class="lead">The gain you need to recover is always bigger than the loss, because you’re growing a smaller account. Lose 10% and you need 11.1% to get back. Lose 50% and you need 100%. The formula is loss ÷ (1 − loss).</p>
-<p class="by">By Indigo Terminal. Updated December 27, 2026.</p>
-</div></div>
-<div class="wrap page">
-<nav class="toc" aria-label="On this page"><p class="lab">On this page</p><a href="#why-it-isn-t-symmetrical">Why it isn’t symmetrical</a><a href="#what-a-losing-streak-costs">What a losing streak costs</a><a href="#streaks-are-more-common-than-they-feel">Streaks are more common than they feel</a><a href="#how-traders-handle-a-drawdown">How traders handle a drawdown</a><a href="#common-questions">Common questions</a></nav>
-<article>
-<figure><div class="fig"><table class="ladder one"><thead><tr><th>Loss</th><th>Gain needed to get back</th></tr></thead><tbody><tr><td>5%</td><td><span class="bar r "><b>5.3%</b><i><u style="width:1.8%"></u></i></span></td></tr><tr><td>10%</td><td><span class="bar r "><b>11.1%</b><i><u style="width:3.7%"></u></i></span></td></tr><tr><td>20%</td><td><span class="bar r "><b>25%</b><i><u style="width:8.3%"></u></i></span></td></tr><tr><td>30%</td><td><span class="bar r "><b>42.9%</b><i><u style="width:14.3%"></u></i></span></td></tr><tr><td>40%</td><td><span class="bar r "><b>66.7%</b><i><u style="width:22.2%"></u></i></span></td></tr><tr><td>50%</td><td><span class="bar r "><b>100%</b><i><u style="width:33.3%"></u></i></span></td></tr><tr><td>60%</td><td><span class="bar r "><b>150%</b><i><u style="width:50.0%"></u></i></span></td></tr><tr><td>75%</td><td><span class="bar r "><b>300%</b><i><u style="width:100.0%"></u></i></span></td></tr></tbody></table></div><figcaption>Gain needed = loss ÷ (1 − loss).</figcaption></figure>
-<h2 id="why-it-isn-t-symmetrical">Why it isn’t symmetrical</h2>
-<p>An account falls from $10,000 to $8,000. That’s a 20% loss. Getting back to $10,000 takes $2,000, and $2,000 is 25% of the $8,000 that’s left.</p>
-<p>Small losses barely show the effect. After a 5% loss you need 5.3%. It gets steep somewhere past 30%, and after a 75% loss you have to turn what’s left into four times as much.</p>
-<h2 id="what-a-losing-streak-costs">What a losing streak costs</h2>
-<p>Suppose you risk a fixed percentage of your current balance on each trade and lose the full amount every time.</p>
-<figure><div class="fig"><table class="data num"><thead><tr><th>Risk per trade</th><th>5 losses</th><th>10 losses</th><th>15 losses</th></tr></thead><tbody><tr><td>1%</td><td>−4.9%</td><td>−9.6%</td><td>−14.0%</td></tr><tr><td>2%</td><td>−9.6%</td><td>−18.3%</td><td>−26.1%</td></tr><tr><td>3%</td><td>−14.1%</td><td>−26.3%</td><td>−36.7%</td></tr><tr><td>5%</td><td>−22.6%</td><td>−40.1%</td><td>−53.7%</td></tr></tbody></table></div><figcaption>Total drawdown after a run of full losses, sizing from the current balance.</figcaption></figure>
-<p>At 1% a trade, ten losses in a row hurt and leave you with most of the account. At 5%, the same ten losses take about 40%, and you’d need roughly 67% to get back.</p>
-<h2 id="streaks-are-more-common-than-they-feel">Streaks are more common than they feel</h2>
-<p>Imagine a coin-flip method that wins half the time. Over 200 trades, the chance of hitting at least one run of five straight losses is about 97%. For a run of eight it’s about 32%.</p>
-<p>So a losing streak doesn’t prove a method has stopped working. It’s something to plan for before it happens.</p>
-<h2 id="how-traders-handle-a-drawdown">How traders handle a drawdown</h2>
-<ul><li><strong>Cut size.</strong> Halving the risk halves the cost of the next loss.</li><li><strong>Set a stopping point.</strong> A daily or weekly loss limit decided in advance, when you’re calm.</li><li><strong>Read the journal.</strong> Losses that followed the plan are a normal cost. Losses that broke it are a different problem.</li><li><strong>Go back up slowly.</strong> Return to full size after a set number of trades that followed the plan, instead of after one good day.</li></ul>
-<p>The common mistake is the reverse, trading bigger to make it back faster. The table shows why that’s so expensive: each further loss raises the gain you need.</p>
-<h2 id="common-questions">Common questions</h2>
-<h3>What’s the difference between a loss and a drawdown?</h3>
-<p>A drawdown is measured from the account’s highest point to its low, before it makes a new high. You can be in a drawdown and still be up on the year.</p>
-<h3>Is a trailing drawdown the same thing?</h3>
-<p>It’s a rule built on it. Prop firms use a limit that follows your highest balance and end the account if you touch it. Our guide to <a href="prop-firm-trailing-drawdown.html">trailing drawdown</a> has an example.</p>
-<aside class="join"><h2>Keep learning with us</h2><p>Drawdowns, overtrading and trading psychology all have lessons in our Discord. They’re the least exciting ones there and probably the most useful.</p><a class="btn p" href="https://discord.gg/BxA3GytGuB">Join free on Discord</a></aside>
-
-</article>
-</div>
-<section class="more"><div class="wrap"><h2>Read next</h2><div class="cards"><a href="risk-reward-win-rate.html"><b>Risk-reward and break-even win rate</b><span>How often you need to be right, for any risk-reward ratio.</span></a><a href="futures-position-size.html"><b>How to work out position size in futures</b><span>The formula, two worked examples and a table for MES and MNQ.</span></a><a href="prop-firm-trailing-drawdown.html"><b>Trailing drawdown and other prop firm rules</b><span>How an account can fail while it’s only $500 below where it started.</span></a></div></div></section>
-</main>
-
-<footer><div class="wrap">
-<span>© 2026 Indigo Terminal</span>
-<nav aria-label="Links"><a href="./">Guides</a><a href="https://discord.gg/BxA3GytGuB">Discord</a><a href="https://www.instagram.com/indigoterminal/">Instagram</a><a href="https://www.tiktok.com/@indigo.intelligence">TikTok</a></nav>
-<p>For research and education only. Nothing here is financial advice. Trading involves risk of loss.</p>
-</div></footer>
-</body></html>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#000;color:#f4efe4;font:18px Georgia,serif}a{color:inherit}</style>
+</head>
+<body><p>This page has moved to <a href="https://indigoterminal.com/guides/drawdown-recovery.html">indigoterminal.com</a>.</p></body>
+</html>
